@@ -1,0 +1,29 @@
+# Build output
+bin/
+obj/
+
+# .NET / Rider / VS
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+.vs/
+.idea/
+*.swp
+
+# NuGet
+*.nupkg
+.nuget/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
